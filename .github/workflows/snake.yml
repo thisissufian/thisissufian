@@ -1,8 +1,8 @@
-name: Generate contribution snake
+name: Update profile cards
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,6 +15,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Build live cards (level, missions, achievements, boss)
+        run: python3 scripts/build_profile.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+          OUT_DIR: dist
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
