@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#141a2a"/>
+    </linearGradient>
+    <linearGradient id="xp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b6ff3b"/>
+      <stop offset="1" stop-color="#3be8ff"/>
+    </linearGradient>
+    <linearGradient id="hp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b8b"/>
+      <stop offset="1" stop-color="#ff7a3b"/>
+    </linearGradient>
+    <pattern id="seg" width="12" height="14" patternUnits="userSpaceOnUse">
+      <rect x="10" width="2" height="14" fill="#0d1117"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .px { font-family: 'Courier New', Consolas, monospace; font-weight: 700; }
+      .lbl { fill: #8b949e; font-size: 12px; letter-spacing: 2px; }
+      .val { fill: #e6edf3; font-size: 15px; }
+      .bar { transform-box: fill-box; transform-origin: left; animation: fill 1.6s cubic-bezier(.2,.8,.2,1) both; }
+      .d1 { animation-delay: .2s } .d2 { animation-delay: .35s } .d3 { animation-delay: .5s } .d4 { animation-delay: .65s } .d5 { animation-delay: .8s }
+      @keyframes fill { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+      .pulse { animation: p 1.6s ease-in-out infinite; }
+      @keyframes p { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+      .blink { animation: bl 1s steps(1) infinite; }
+      @keyframes bl { 50% { opacity: 0 } }
+      .pop { transform-box: fill-box; transform-origin: center; animation: pop .5s cubic-bezier(.2,1.6,.4,1) both; }
+      @keyframes pop { from { transform: scale(.85); opacity: 0 } to { transform: scale(1); opacity: 1 } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="252" rx="14" fill="url(#bg)"/>
+  <path d="M1 35 V15 A14 14 0 0 1 15 1 H885 A14 14 0 0 1 899 15 V35 Z" fill="#161b22"/>
+  <rect x="1" y="1" width="898" height="252" rx="14" fill="none" stroke="#30363d" stroke-width="2"/>
+  <text x="24" y="24" class="px" font-size="13" fill="#b6ff3b" letter-spacing="3">■ DAILY_MISSIONS.EXE</text>
+  <text x="876" y="24" class="px " font-size="13" fill="#8b949e" text-anchor="end">SYNCED 2026-12-26 UTC</text>
+
+  <g transform="translate(28,56)">
+    <rect width="70" height="22" rx="4" fill="none" stroke="#ff3b8b"/>
+    <text class="px" x="35" y="15" font-size="11" fill="#ff3b8b" text-anchor="middle" letter-spacing="1">DAILY</text>
+    <text class="px" x="86" y="16" font-size="14" fill="#e6edf3">Land a contribution today</text>
+    <rect x="430" y="6" width="200" height="10" rx="2" fill="#21262d"/>
+    <rect class="bar d1" x="430" y="6" width="0" height="10" rx="2" fill="#ff3b8b"/>
+    <text class="px" x="642" y="15" font-size="12" fill="#8b949e">0/1</text>
+    <text class="px" x="844" y="15" font-size="12" fill="#8b949e" text-anchor="end">IN PROGRESS</text>
+  </g>
+  <g transform="translate(28,94)">
+    <rect width="70" height="22" rx="4" fill="none" stroke="#ff3b8b"/>
+    <text class="px" x="35" y="15" font-size="11" fill="#ff3b8b" text-anchor="middle" letter-spacing="1">DAILY</text>
+    <text class="px" x="86" y="16" font-size="14" fill="#e6edf3">Combo: 5 contributions in one day</text>
+    <rect x="430" y="6" width="200" height="10" rx="2" fill="#21262d"/>
+    <rect class="bar d2" x="430" y="6" width="0" height="10" rx="2" fill="#ff3b8b"/>
+    <text class="px" x="642" y="15" font-size="12" fill="#8b949e">0/5</text>
+    <text class="px" x="844" y="15" font-size="12" fill="#8b949e" text-anchor="end">IN PROGRESS</text>
+  </g>
+  <g transform="translate(28,132)">
+    <rect width="70" height="22" rx="4" fill="none" stroke="#3be8ff"/>
+    <text class="px" x="35" y="15" font-size="11" fill="#3be8ff" text-anchor="middle" letter-spacing="1">WEEKLY</text>
+    <text class="px" x="86" y="16" font-size="14" fill="#e6edf3">Show up 4 days this week</text>
+    <rect x="430" y="6" width="200" height="10" rx="2" fill="#21262d"/>
+    <rect class="bar d3" x="430" y="6" width="50" height="10" rx="2" fill="#3be8ff"/>
+    <text class="px" x="642" y="15" font-size="12" fill="#8b949e">1/4</text>
+    <text class="px" x="844" y="15" font-size="12" fill="#8b949e" text-anchor="end">IN PROGRESS</text>
+  </g>
+  <g transform="translate(28,170)">
+    <rect width="70" height="22" rx="4" fill="none" stroke="#3be8ff"/>
+    <text class="px" x="35" y="15" font-size="11" fill="#3be8ff" text-anchor="middle" letter-spacing="1">WEEKLY</text>
+    <text class="px" x="86" y="16" font-size="14" fill="#e6edf3">Stack 15 contributions this week</text>
+    <rect x="430" y="6" width="200" height="10" rx="2" fill="#21262d"/>
+    <rect class="bar d4" x="430" y="6" width="40" height="10" rx="2" fill="#3be8ff"/>
+    <text class="px" x="642" y="15" font-size="12" fill="#8b949e">3/15</text>
+    <text class="px" x="844" y="15" font-size="12" fill="#8b949e" text-anchor="end">IN PROGRESS</text>
+  </g>
+  <g transform="translate(28,208)">
+    <rect width="70" height="22" rx="4" fill="none" stroke="#ffd23b"/>
+    <text class="px" x="35" y="15" font-size="11" fill="#ffd23b" text-anchor="middle" letter-spacing="1">SEASON</text>
+    <text class="px" x="86" y="16" font-size="14" fill="#e6edf3">Reach LV. 5</text>
+    <rect x="430" y="6" width="200" height="10" rx="2" fill="#21262d"/>
+    <rect class="bar d5" x="430" y="6" width="109" height="10" rx="2" fill="#ffd23b"/>
+    <text class="px" x="642" y="15" font-size="12" fill="#8b949e">380/700</text>
+    <text class="px" x="844" y="15" font-size="12" fill="#8b949e" text-anchor="end">IN PROGRESS</text>
+  </g>
+</svg>
